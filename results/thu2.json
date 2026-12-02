@@ -1,0 +1,79 @@
+{
+  "name": "thu2",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giam so anh mo phong tu 200 xuong 100 khi tron voi anh that de giam lech mien.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 77,
+  "labels": "76ac205a17ef",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 5,
+        "fp": 8,
+        "ap50": 27.0,
+        "recall": 23.8,
+        "precision": 38.5
+      },
+      "car": {
+        "support": 109,
+        "tp": 61,
+        "fp": 17,
+        "ap50": 63.4,
+        "recall": 56.0,
+        "precision": 78.2
+      },
+      "all": {
+        "support": 130,
+        "tp": 66,
+        "fp": 25,
+        "ap50": 45.2,
+        "recall": 50.8,
+        "precision": 72.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}

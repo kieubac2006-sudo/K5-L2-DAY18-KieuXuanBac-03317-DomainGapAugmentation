@@ -1,0 +1,82 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Chi bat augmentation don gian fliplr va hsv_v de do rieng tac dong bien doi co ban.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.3
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 78,
+  "labels": "76ac205a17ef",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 4,
+        "fp": 10,
+        "ap50": 19.1,
+        "recall": 19.0,
+        "precision": 28.6
+      },
+      "car": {
+        "support": 109,
+        "tp": 62,
+        "fp": 19,
+        "ap50": 66.0,
+        "recall": 56.9,
+        "precision": 76.5
+      },
+      "all": {
+        "support": 130,
+        "tp": 66,
+        "fp": 29,
+        "ap50": 42.5,
+        "recall": 50.8,
+        "precision": 69.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}
